@@ -10,4 +10,12 @@ terraform {
 
 provider "aws" {
   region = var.aws_region
+
+  default_tags {
+    tags = {
+      Owner     = "Rishan B H"
+      Project   = "Rishan AWS Static Website"
+      ManagedBy = "Terraform"
+    }
+  }
 }
