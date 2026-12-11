@@ -1,0 +1,9 @@
+# Optional remote state: create your own private S3 state bucket first.
+# Copy to backend.tf and replace the placeholders before terraform init.
+terraform {
+  backend "s3" {
+    bucket = "REPLACE-WITH-YOUR-OWN-STATE-BUCKET"
+    key    = "static-website/terraform.tfstate"
+    region = "us-east-1"
+  }
+}

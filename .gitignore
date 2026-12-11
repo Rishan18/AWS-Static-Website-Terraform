@@ -1,0 +1,19 @@
+# Terraform local files, state, and sensitive configuration
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+backend.tf
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.env
+.env.*
+*.pem
+# Keep .terraform.lock.hcl under version control when generated.
